@@ -1,0 +1,30 @@
+.chat-card{
+  background: linear-gradient(180deg, rgba(247, 246, 246, 0.02), rgba(235, 232, 232, 0.01));
+  border:1px solid rgba(255,255,255,0.03);
+  border-radius:12px;
+  padding:16px;
+  box-shadow: 0 6px 24px rgba(2,6,23,0.6);
+}
+
+.messages{
+  max-height:48vh;
+  overflow:auto;
+  padding:12px;
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+}
+
+.message{max-width:78%; padding:10px 12px; border-radius:12px; line-height:1.4; box-shadow: 0 2px 6px rgba(2,6,23,0.6);}
+.message.user{align-self:flex-end; background:linear-gradient(90deg,var(--user),#008f8b); color:white; border-bottom-right-radius:6px}
+.message.assistant{align-self:flex-start; background:linear-gradient(90deg,#081426, rgba(255,255,255,0.02)); color:var(--text); border-bottom-left-radius:6px}
+.message.system{align-self:center; background:transparent; color:var(--muted); font-size:13px}
+
+.meta{font-size:12px; color:var(--muted); margin-bottom:6px}
+
+.composer{display:flex; gap:8px; margin-top:12px}
+.composer textarea{flex:1; resize:none; padding:10px 12px; border-radius:8px; border:1px solid rgba(255,255,255,0.04); background:transparent; color:var(--text);}
+.composer button{background:var(--accent); color:white; border:none; padding:10px 14px; border-radius:8px; cursor:pointer}
+.composer button:disabled{opacity:0.6; cursor:default}
+
+.empty{color:var(--muted); padding:18px; text-align:center}
